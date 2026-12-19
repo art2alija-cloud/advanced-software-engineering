@@ -2,7 +2,7 @@ from Shape import Shape
 
 
 class Square(Shape):
-    def __init__(self, color: str, side: float):
+    def __init__(self, color: str, side: float = 4.0):
         super().__init__(color)
         self.__side = side
 
